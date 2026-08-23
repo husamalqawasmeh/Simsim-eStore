@@ -1,0 +1,6 @@
+{
+  "name": "Simsim! Electronics Dubai",
+  "description": "Modern front-end e-commerce store for Simsim! electronics in Dubai featuring a sticky tech navbar, lightning bolt branding, product catalog in AED, deals, and interactive cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
